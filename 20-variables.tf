@@ -8,6 +8,7 @@ variable "container_name" {
   description = "Name of the ECS container"
   type        = string
   default     = null
+  nullable    = true
 }
 
 variable "cluster_id" {
