@@ -22,7 +22,12 @@ resource "aws_ecs_service" "this" {
     container_port   = var.port
   }
 
-  tags = var.tags
+  tags = merge(
+    {
+      Name = var.name
+    },
+    var.tags
+  )
 
   lifecycle {
     ignore_changes = [tags_all]
