@@ -7,7 +7,7 @@ and target group. The service is always behind a load balancer.
 
 ```hcl
 module "checkout_service" {
-  source = "git::https://gitlab.com/dalziel-engineering/automation/iac/modules/aws-ecs-service.git?ref=v0.1.0"
+  source = "git::https://gitlab.com/dalziel-engineering/automation/iac/modules/aws-ecs-service.git?ref=v0.2.0"
 
   name            = "checkout-api"
   cluster_id      = module.platform_cluster.id
@@ -33,7 +33,7 @@ service:
 
 ```hcl
 module "worker_service" {
-  source = "git::https://gitlab.com/dalziel-engineering/automation/iac/modules/aws-ecs-service.git?ref=v0.1.0"
+  source = "git::https://gitlab.com/dalziel-engineering/automation/iac/modules/aws-ecs-service.git?ref=v0.2.0"
 
   name           = "worker"
   container_name = "worker-app"
