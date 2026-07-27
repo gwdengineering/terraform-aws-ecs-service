@@ -68,7 +68,7 @@ variable "grace_period" {
 }
 
 variable "wait_for_steady_state" {
-  description = ""
+  description = "Blocks the apply until the service reaches a steady state"
   type        = bool
   default     = true
   nullable    = false
